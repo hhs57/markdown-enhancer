@@ -2,7 +2,7 @@
   "name": "markdown-enhancer",
   "displayName": "markdown-enhancer",
   "description": "markdown编辑器",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "engines": {
     "vscode": "^1.105.0"
   },
