@@ -1,0 +1,81 @@
+{
+    "Bold": {
+        "prefix": "bold",
+        "body": [
+            "**${1:text}**"
+        ],
+        "description": "Bold text"
+    },
+    "Italic": {
+        "prefix": "italic",
+        "body": [
+            "*${1:text}*"
+        ],
+        "description": "Italic text"
+    },
+    "Code": {
+        "prefix": "code",
+        "body": [
+            "`${1:code}`"
+        ],
+        "description": "Code"
+    },
+    "Code Block": {
+        "prefix": "codeblock",
+        "body": [
+            "```${1:language}",
+            "$2",
+            "```"
+        ],
+        "description": "Code block"
+    },
+    "Link": {
+        "prefix": "link",
+        "body": [
+            "[${1:text}](${2:url})"
+        ],
+        "description": "Link"
+    },
+    "Image": {
+        "prefix": "image",
+        "body": [
+            "![${1:alt text}](${2:image url})"
+        ],
+        "description": "Image"
+    },
+    "Unordered List": {
+        "prefix": "ul",
+        "body": [
+            "- ${1:item}"
+        ],
+        "description": "Unordered list"
+    },
+    "Ordered List": {
+        "prefix": "ol",
+        "body": [
+            "1. ${1:item}"
+        ],
+        "description": "Ordered list"
+    },
+    "Heading 1": {
+        "prefix": "h1",
+        "body": [
+            "# ${1:Heading}"
+        ],
+        "description": "Heading 1"
+    },
+    "Heading 2": {
+        "prefix": "h2",
+        "body": [
+            "## ${1:Heading}"
+        ],
+        "description": "Heading 2"
+    },
+    "Heading 3": {
+        "prefix": "h3",
+        "body": [
+            "### ${1:Heading}"
+        ],
+        "description": "Heading 3"
+    }
+}
